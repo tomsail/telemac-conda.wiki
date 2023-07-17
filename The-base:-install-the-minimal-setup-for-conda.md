@@ -21,10 +21,64 @@ Just install mamba on the base env:
 from now on when you need to install a package use: 
 * `mamba install <package>`
 
-## Use the base env for running Jupyterlab
+## JupyterLab
+### Use the base env for running Jupyterlab
 The idea is that you have multiple conda envs served to a single Jupyterlab instance running from the base. So
 * on the base install jupyterlab: 
 * `mamba install jupyterlab`
 
 Also here you install all extensions if there are any.
+### Multiple labs
+If you need multiple versions of jupyterlab you can create envs for that. In that case, you don't mess with the base but instead
 
+* `mamba create -n jlab2 jupyterlab<3`
+
+* `mamba create -n jlab3 jupyterlab=3`
+then activate the one you want and run jupyterlab as you would
+
+* `conda activate jlab2`
+* `jupyter lab`
+
+### Use environment yaml files
+Document your envs in a file so that you can replicate fast if you need.
+
+A typical **myenv.yml** file is :
+
+> name: myenv
+
+> channels:
+>   - "conda-forge"
+>   - "gbrey" # additional channels if need be
+
+> dependencies:
+>   - "numpy"
+>   - "xarray"
+>   - "pandas"
+>   - "ipykernel"
+
+**Make sure ipykernel is there.**
+
+You can create the env with:
+
+* `mamba env create -f myenv.yml`
+
+Once it is created:
+
+* `conda activate myenv`
+* `python -m ipykernel install --name myenv --user`
+
+The last command will create a hook in Jupyterlab.
+
+### Use kernel hooks for any env you've created (see above)
+You should run jupyterlab from the base env:
+
+* `jupyter lab`
+
+Then open a Notebook and choose the kernel (top right) where your previously defined myenv should be present.
+
+### Tips
+Don't mix **pypi** and **conda**
+When you sense instability delete the env:
+* `conda env remove -n myenv`
+
+and build it again.
