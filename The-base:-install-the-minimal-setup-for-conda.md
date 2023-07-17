@@ -7,7 +7,8 @@ It is lightweight and expandable so that you don't download packages that you do
 ## Use [conda-forge](https://conda-forge.org/)
 Conda-forge is community run and is more updated in terms of wide package support. So in the base env type:
 
-`conda config --add channels conda-forge `
+`conda config --add channels conda-forge`
+
 `conda config --set channel_priority strict`
 
 This will create a ~/.condarc file that will control the channel priority.
