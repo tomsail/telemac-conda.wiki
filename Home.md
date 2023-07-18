@@ -2,14 +2,14 @@ Welcome to the wiki of the conda package of the TELEMAC-MASCARET solver.
 
 This package is free and open-source.
 First have a look on how to [install conda](https://github.com/tomsail/telemac-conda/wiki/Install-conda).
-## Why conda? 
+# Why conda? 
 
 The primary value of Conda is:
 * It is multi-platform, running on Windows, Mac and Linux,
 * It is multi-language, supporting Python, R, Ruby, Lua, Scala, Java, JavaScript, C/ C++, FORTRAN, and more, and
 * It has a very efficient and advanced [mechanism for managing dependencies across platforms](https://en.wikipedia.org/wiki/Conda_(package_manager)).
 
-## TELEMAC
+# TELEMAC
 
 The package was build using this guide on [Medium](https://medium.com/runic-software/simple-guide-to-conda-packages-4658cee798d6)
 
