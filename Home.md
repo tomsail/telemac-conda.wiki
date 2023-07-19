@@ -1,7 +1,11 @@
-Welcome to the wiki of the conda package of the TELEMAC-MASCARET solver. 
+Welcome to the wiki of the conda package of the openTELEMAC system!
+
+![TELEMAC](http://www.opentelemac.org/media/kunena/attachments/75/openTELEMAC_hr.png)
 
 This package is free and open-source.
+
 First have a look on how to [install conda](https://github.com/tomsail/telemac-conda/wiki/Install-conda).
+
 # Why conda? 
 
 The primary value of Conda is:
