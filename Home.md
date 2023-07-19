@@ -36,5 +36,6 @@ The first release is build for a minimal setup:
   * python (3.10)
 
 * compiled dynamically: working hence working with the API
+
 More info about running TELEMAC using the conda package is on the [wiki](https://github.com/tomsail/telemac-conda/wiki/Running-TELEMAC)
  
