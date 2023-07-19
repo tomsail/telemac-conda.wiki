@@ -35,3 +35,5 @@ The first release is build for a minimal setup:
   * openmpi
   * python (3.10)
 
+* compiled dynamically: working hence working with the API
+
