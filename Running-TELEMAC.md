@@ -2,8 +2,10 @@
 This package has been built with the same architecture as the [openTELEMAC repository](https://gitlab.pam-retd.fr/otm/telemac-mascaret).
 
 To check that the environment is correctly installed, first activate your conda environment :
+
     mamba activate telemac
 then try to compile the binaries from the sources: 
+
     compile_telemac.py
 
 # Run an example 
