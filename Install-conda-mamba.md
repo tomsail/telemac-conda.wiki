@@ -17,7 +17,14 @@ Once this is set, do an update so that all your default packages are replaced by
     conda update --all
 
 # Use [mamba](https://github.com/mamba-org/mamba)
-We recommend to use as it is much faster than the conda package. Find out more [here](https://github.com/mamba-org/mamba) 
+We recommend to use as it is much faster than the conda package. 
+
+`mamba` is a reimplementation of the conda package manager in C++.
+* parallel downloading of repository data and package files using multi-threading
+* libsolv for much faster dependency solving, a state of the art library used in the RPM package manager of Red Hat, Fedora and OpenSUSE
+* core parts of mamba are implemented in C++ for maximum efficiency
+
+Find out more [here](https://github.com/mamba-org/mamba) 
 
 To install mamba, use:
 
