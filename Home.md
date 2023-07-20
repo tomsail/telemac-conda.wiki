@@ -39,7 +39,7 @@ The first release is build for a minimal setup:
   * openmpi
   * python (3.10)
 
-* compiled dynamically: working hence working with the API
+* compiled dynamically: working (API operational)
 
 More info about running TELEMAC using the conda package is on the [wiki](https://github.com/tomsail/telemac-conda/wiki/Running-TELEMAC)
  
