@@ -18,6 +18,11 @@ We suggest to download the latest tag **v8p4** on the [openTELEMAC repository](h
     git pull origin v8p4r0`
 
 
+go to any example and run it: 
+
+    cd examples/tomawac/Manche
+    tomawac.py tom_manches.cas
+
 
 
 
