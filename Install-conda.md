@@ -29,8 +29,8 @@ from now on when you need to install a package use:
 
 # JupyterLab
 ## Use the base env for running Jupyterlab
-The idea is that you have multiple conda envs served to a single Jupyterlab instance running from the base. So
-* on the base install jupyterlab: 
+The idea is that you have multiple conda envs served to a single Jupyterlab instance running from the base. 
+So on the base install jupyterlab: 
 
     mamba install jupyterlab
 
@@ -39,8 +39,8 @@ Also here you install all extensions if there are any.
 If you need multiple versions of jupyterlab you can create envs for that. In that case, you don't mess with the base but instead
 
     mamba create -n jlab2 jupyterlab<3 
-
     mamba create -n jlab3 jupyterlab=3
+
 then activate the one you want and run jupyterlab as you would
 
     conda activate jlab2
@@ -85,6 +85,7 @@ Then open a Notebook and choose the kernel (top right) where your previously def
 ## Tips
 Don't mix **pypi** and **conda**
 When you sense instability delete the env:
+
     conda env remove -n myenv`
 
 and build it again.
