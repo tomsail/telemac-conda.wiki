@@ -23,8 +23,7 @@ We recommend to use as it is much faster than the conda package.
 * parallel downloading of repository data and package files using multi-threading
 * libsolv for much faster dependency solving, a state of the art library used in the RPM package manager of Red Hat, Fedora and OpenSUSE
 * core parts of mamba are implemented in C++ for maximum efficiency
-
-Find out more [here](https://github.com/mamba-org/mamba) 
+(Find out more [here](https://github.com/mamba-org/mamba))
 
 To install mamba, use:
 
