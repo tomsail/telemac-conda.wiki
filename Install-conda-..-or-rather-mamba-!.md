@@ -19,7 +19,7 @@ Once this is set, do an update so that all your default packages are replaced by
 # Use [mamba](https://github.com/mamba-org/mamba)
 We recommend to use as it is much faster than the conda package. 
 
-`mamba` is a reimplementation of the conda package manager in C++. Thins that make it faster:
+`mamba` is a reimplementation of the conda package manager in C++. The implementations that make it faster are:
 * parallel downloading of repository data and package files using multi-threading
 * libsolv for much faster dependency solving, a state of the art library used in the RPM package manager of Red Hat, Fedora and OpenSUSE
 * core parts of mamba are implemented in C++ for maximum efficiency
