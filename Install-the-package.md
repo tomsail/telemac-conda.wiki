@@ -9,5 +9,5 @@ to install the package, we recommend to use mamba (see link) and choose the chan
 
 # Install with the examples 
 
-    mamba install -c tomsail telemac
-    mamba create -n telemac -c tomsail telemac
+    mamba install -c tomsail telemac-examples
+    mamba create -n telemac -c tomsail telemac-examples
