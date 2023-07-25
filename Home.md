@@ -25,7 +25,7 @@ The first release is build for a minimal setup:
   * KHIONE
   * NESTOR
   * POSTEL3D
-  * SISYPHE
+  * SISYPHE (removed)
   * STBTEL
   * **API**
   * TELEMAC2D
