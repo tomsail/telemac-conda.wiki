@@ -7,7 +7,7 @@ to install the package, we recommend to use mamba (see link) and choose the chan
 
     mamba create -n telemac -c tomsail telemac
 
-# Install with the examples 
+# Create an environment with the examples 
 
-    mamba install -c tomsail telemac-examples
-    mamba create -n telemac -c tomsail telemac-examples
+    mamba create -n telemac-test -c tomsail telemac-examples
+    mamba activate telemac-test
