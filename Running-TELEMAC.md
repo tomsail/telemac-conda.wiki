@@ -14,6 +14,7 @@ For the sake of space, this package does **not** comport the examples & notebook
 We suggest to download the latest tag **v8p4** on the [openTELEMAC repository](https://gitlab.pam-retd.fr/otm/telemac-mascaret/-/tree/v8p4r0?ref_type=tags): 
 
     git clone https://gitlab.pam-retd.fr/otm/telemac-mascaret.git`
+    cd telemac-mascaret
     git checkout -b v8p4r0`
     git pull origin v8p4r0`
 
