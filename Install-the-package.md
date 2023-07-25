@@ -6,3 +6,8 @@ to install the package, we recommend to use mamba (see link) and choose the chan
 # Create an environment with TELEMAC 
 
     mamba create -n telemac -c tomsail telemac
+
+# Install with the examples 
+
+    mamba install -c tomsail telemac
+    mamba create -n telemac -c tomsail telemac
