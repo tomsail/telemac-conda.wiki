@@ -72,12 +72,12 @@ More info [here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks
 
 You can create the env with:
 
-    mamba env create -f myenv.yml`
+    mamba env create -f myenv.yml
 
 Once it is created:
 
-    conda activate myenv`
-    python -m ipykernel install --name myenv --user`
+    conda activate myenv
+    python -m ipykernel install --name myenv --user
 
 The last command will create a hook in Jupyterlab.
 
@@ -92,6 +92,6 @@ Then open a Notebook and choose the kernel (top right) where your previously def
 Don't mix **pypi** and **conda**
 When you sense instability delete the env:
 
-    conda env remove -n myenv`
+    conda env remove -n myenv
 
 and build it again.
